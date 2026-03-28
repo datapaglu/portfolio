@@ -1,0 +1,1265 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aditya Prakash — Automation Engineer & Backend Developer</title>
+    <meta name="description"
+        content="Automation Engineer at Ericsson building scalable backend systems with Python, Django, PostgreSQL. Based in Noida, India.">
+    <meta property="og:title" content="Aditya Prakash — Automation Engineer">
+    <meta property="og:description"
+        content="Backend systems that solve real problems. Python · Django · PostgreSQL · Ericsson.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- CURSOR -->
+    <div id="cursor"></div>
+    <div id="cursor-ring"></div>
+
+    <!-- NAV -->
+    <nav id="navbar">
+        <div class="nav-inner">
+            <a href="#hero" class="logo">Aditya Prakash</a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="#contact" class="nav-cta">Hire Me ↗</a>
+            <div class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="hero">
+        <canvas id="particles-canvas"></canvas>
+        <div class="hero-grid-bg"></div>
+        <div class="hero-glow"></div>
+        <div class="hero-content">
+            <div class="hero-left">
+                <div class="hero-badge">
+                    🟢 &nbsp;Available for Senior Roles
+                </div>
+                <h1 class="hero-h1">
+                    <span class="grad">Building Scalable<br>Automation &amp;<br>Backend Systems</span>
+                </h1>
+                <div class="hero-typed">
+                    <span id="typed-text"></span><span class="typed-cursor"></span>
+                </div>
+                <p class="hero-desc">
+                    Automation Engineer at <strong>Ericsson</strong> · <strong>2+ Years</strong> of production-grade
+                    engineering. I re-architect broken systems, eliminate data corruption, and build REST APIs that
+                    scale.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn-primary">View My Work →</a>
+                    <a href="#" class="btn-secondary" id="resume-btn">↓ Download Resume</a>
+                </div>
+                <div class="hero-tags">
+                    <span class="tech-pill">🐍 Python</span>
+                    <span class="tech-pill">🌐 Django</span>
+                    <span class="tech-pill">🗄️ PostgreSQL</span>
+                    <span class="tech-pill">🔧 Flask</span>
+                    <span class="tech-pill">☁️ GCP</span>
+                    <span class="tech-pill">🐳 Docker</span>
+                    <span class="tech-pill">⚡ REST APIs</span>
+                    <span class="tech-pill">🤖 Automation</span>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="terminal-window">
+                    <div class="terminal-bar">
+                        <div class="terminal-dot red"></div>
+                        <div class="terminal-dot yellow"></div>
+                        <div class="terminal-dot green"></div>
+                        <span class="terminal-title">aditya@ericsson:~/portfolio</span>
+                    </div>
+                    <div class="terminal-body typed-code">
+                        <span class="t-line"><span class="t-comment"># GDR Tool — The Corruption Killer</span></span>
+                        <span class="t-line"><span class="t-keyword">from</span> <span class="t-fn">flask</span> <span
+                                class="t-keyword">import</span> <span class="t-var">Flask, jsonify</span></span>
+                        <span class="t-line"><span class="t-keyword">from</span> <span class="t-fn">sqlalchemy</span>
+                            <span class="t-keyword">import</span> <span class="t-var">create_engine</span></span>
+                        <span class="t-line">&nbsp;</span>
+                        <span class="t-line"><span class="t-keyword">class</span> <span
+                                class="t-fn">DataIntegrityEngine</span>:</span>
+                        <span class="t-line">&nbsp;&nbsp;&nbsp;&nbsp;<span class="t-keyword">def</span> <span
+                                class="t-fn">__init__</span>(<span class="t-var">self</span>):</span>
+                        <span class="t-line">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+                                class="t-var">self.engine</span> = <span class="t-fn">create_engine</span>(</span>
+                        <span
+                            class="t-line">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+                                class="t-str">"postgresql://prod"</span></span>
+                        <span class="t-line">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;)</span>
+                        <span class="t-line">&nbsp;</span>
+                        <span class="t-line">&nbsp;&nbsp;&nbsp;&nbsp;<span class="t-keyword">def</span> <span
+                                class="t-fn">process</span>(<span class="t-var">self, data</span>):</span>
+                        <span class="t-line">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="t-comment">#
+                                ACID-compliant transaction</span></span>
+                        <span class="t-line">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+                                class="t-var">corruption_rate</span> = <span class="t-num">0.0</span> <span
+                                class="t-comment"># ✅</span></span>
+                        <span class="t-line">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+                                class="t-keyword">return</span> {<span class="t-str">"integrity"</span>: <span
+                                class="t-str">"100%"</span>}</span>
+                        <span class="t-line"><span class="t-prompt">$</span> <span class="t-var">Data corruption
+                                eliminated.</span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <!-- STATS -->
+    <div class="section-divider"></div>
+    <section id="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item fade-up">
+                    <span class="stat-num" data-target="2">0</span>
+                    <span
+                        style="font-family:var(--font-head);font-size:42px;font-weight:800;background:linear-gradient(135deg,var(--blue),var(--purple));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">+</span>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+                <div class="stat-item fade-up">
+                    <span class="stat-num" data-target="3">0</span>
+                    <div class="stat-label">Production Tools Built</div>
+                </div>
+                <div class="stat-item fade-up">
+                    <span class="stat-num" data-target="25">0</span>
+                    <div class="stat-label">Dashboards Managed</div>
+                </div>
+                <div class="stat-item fade-up">
+                    <span class="stat-num" data-target="100">0</span>
+                    <span
+                        style="font-family:var(--font-head);font-size:42px;font-weight:800;background:linear-gradient(135deg,var(--blue),var(--purple));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">%</span>
+                    <div class="stat-label">Data Integrity Achieved</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee-wrapper">
+        <div class="marquee-track" id="marquee">
+            <span class="marquee-item">Python <span class="dot"></span></span>
+            <span class="marquee-item">Django <span class="dot"></span></span>
+            <span class="marquee-item">Flask <span class="dot"></span></span>
+            <span class="marquee-item">PostgreSQL <span class="dot"></span></span>
+            <span class="marquee-item">REST APIs <span class="dot"></span></span>
+            <span class="marquee-item">Celery <span class="dot"></span></span>
+            <span class="marquee-item">Redis <span class="dot"></span></span>
+            <span class="marquee-item">Docker <span class="dot"></span></span>
+            <span class="marquee-item">Linux <span class="dot"></span></span>
+            <span class="marquee-item">Google Cloud <span class="dot"></span></span>
+            <span class="marquee-item">SQLAlchemy <span class="dot"></span></span>
+            <span class="marquee-item">Pandas <span class="dot"></span></span>
+            <span class="marquee-item">Pexpect <span class="dot"></span></span>
+            <span class="marquee-item">Shell Scripting <span class="dot"></span></span>
+            <span class="marquee-item">XML Parsing <span class="dot"></span></span>
+            <span class="marquee-item">Agile <span class="dot"></span></span>
+            <!-- duplicated for seamless loop -->
+            <span class="marquee-item">Python <span class="dot"></span></span>
+            <span class="marquee-item">Django <span class="dot"></span></span>
+            <span class="marquee-item">Flask <span class="dot"></span></span>
+            <span class="marquee-item">PostgreSQL <span class="dot"></span></span>
+            <span class="marquee-item">REST APIs <span class="dot"></span></span>
+            <span class="marquee-item">Celery <span class="dot"></span></span>
+            <span class="marquee-item">Redis <span class="dot"></span></span>
+            <span class="marquee-item">Docker <span class="dot"></span></span>
+            <span class="marquee-item">Linux <span class="dot"></span></span>
+            <span class="marquee-item">Google Cloud <span class="dot"></span></span>
+            <span class="marquee-item">SQLAlchemy <span class="dot"></span></span>
+            <span class="marquee-item">Pandas <span class="dot"></span></span>
+            <span class="marquee-item">Pexpect <span class="dot"></span></span>
+            <span class="marquee-item">Shell Scripting <span class="dot"></span></span>
+            <span class="marquee-item">XML Parsing <span class="dot"></span></span>
+            <span class="marquee-item">Agile <span class="dot"></span></span>
+        </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <div class="container">
+            <div class="section-tag">About Me</div>
+            <h2 class="section-h2">The Engineer Behind<br>the Systems</h2>
+            <div class="about-grid">
+                <div class="about-text fade-up">
+                    <p>I'm <strong>Aditya Prakash</strong>, an Automation Engineer at <strong>Ericsson</strong> in
+                        Noida, where I build backend systems that solve real operational problems.</p>
+                    <p>I re-architected a business-critical <strong>Excel processing system</strong> from file-based to
+                        a <strong>PostgreSQL-backed solution</strong> — eliminating data corruption entirely. I design
+                        REST APIs, build admin dashboards, and automate complex Linux workflows using <strong>Python,
+                            Flask, and Django</strong>.</p>
+                    <p>Certified in <strong>Google Cloud Infrastructure</strong> and BCSS Automation, I work in Agile
+                        teams with direct client interaction. I'm currently looking for <strong>senior Backend Developer
+                            or Automation Engineer roles</strong> where I can build things that matter.</p>
+                    <div class="about-certs">
+                        <span class="cert-badge"><span class="dot"></span> BCSS NDO Certified</span>
+                        <span class="cert-badge"><span class="dot"></span> BCSS RPA Certified</span>
+                        <span class="cert-badge"><span class="dot"></span> Google Cloud Infrastructure</span>
+                        <span class="cert-badge"><span class="dot"></span> Agile Practitioner</span>
+                    </div>
+                </div>
+                <div class="about-right fade-up">
+                    <div class="exp-card">
+                        <div
+                            style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:12px">
+                            <div>
+                                <div class="exp-co">Ericsson</div>
+                                <div class="exp-role">Automation Engineer</div>
+                                <div class="exp-period">2022 — Present · Noida, India</div>
+                            </div>
+                            <div
+                                style="background:var(--blue-dim);border:1px solid rgba(59,130,246,0.2);border-radius:6px;padding:4px 10px;font-size:11px;font-weight:700;color:var(--blue);white-space:nowrap">
+                                Current</div>
+                        </div>
+                        <ul class="exp-points">
+                            <li>Re-architected Excel GDR Tool to PostgreSQL — 100% corruption elimination</li>
+                            <li>Built Bulk Ticket Manager with RBAC for engineering teams</li>
+                            <li>Developed Telecom IPv4→IPv6 migration automation suite</li>
+                            <li>Managed 25+ operational dashboards with real-time data sync</li>
+                            <li>Automated Linux workflows using Python, Pexpect &amp; Shell scripting</li>
+                            <li>Direct client interaction in Agile sprint ceremonies</li>
+                        </ul>
+                    </div>
+                    <div
+                        style="background:var(--card);border:1px solid var(--border);border-radius:10px;padding:20px;display:flex;align-items:center;gap:16px">
+                        <div style="font-size:28px">📍</div>
+                        <div>
+                            <div style="font-size:13px;font-weight:600;color:var(--text)">Based in Noida, India</div>
+                            <div style="font-size:12px;color:var(--text3);margin-top:2px">Open to remote & hybrid
+                                opportunities</div>
+                        </div>
+                        <div style="margin-left:auto;text-align:right">
+                            <div style="font-size:12px;color:var(--text3)">Email</div>
+                            <div style="font-size:12px;color:var(--blue)">aditya.prakash7665<br>@gmail.com</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+        <div class="container">
+            <div class="section-tag">Case Studies</div>
+            <h2 class="section-h2">Production Systems<br>I've Shipped</h2>
+            <p class="section-sub">Real problems. Real solutions. Real impact. Each project is a case study in systems
+                thinking.</p>
+
+            <div class="filter-tabs" style="margin-top:36px">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="automation">Automation</button>
+                <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+                <button class="filter-btn" data-filter="devops">DevOps</button>
+                <button class="filter-btn" data-filter="enterprise">Enterprise</button>
+            </div>
+
+            <div class="projects-grid" id="projects-grid">
+
+                <!-- PROJECT 1 -->
+                <div class="project-card fade-up" data-category="fullstack automation" data-project-id="gdr-tool">
+                    <div class="project-thumb">
+                        <div class="project-thumb-bg p1">
+                            <svg width="80" height="80" viewBox="0 0 80 80" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <rect x="10" y="15" width="60" height="50" rx="4" stroke="rgba(59,130,246,0.4)"
+                                    stroke-width="1.5" fill="rgba(59,130,246,0.08)" />
+                                <rect x="18" y="23" width="44" height="6" rx="2" fill="rgba(59,130,246,0.3)" />
+                                <rect x="18" y="33" width="30" height="4" rx="2" fill="rgba(255,255,255,0.15)" />
+                                <rect x="18" y="41" width="36" height="4" rx="2" fill="rgba(255,255,255,0.1)" />
+                                <rect x="18" y="49" width="24" height="4" rx="2" fill="rgba(255,255,255,0.08)" />
+                                <circle cx="60" cy="58" r="12" fill="rgba(16,185,129,0.2)" stroke="rgba(16,185,129,0.5)"
+                                    stroke-width="1.5" />
+                                <path d="M54 58l4 4 8-8" stroke="#10b981" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <span class="project-cat-tag">Full Stack + Automation</span>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-name">GDR Tool</div>
+                        <div class="project-tagline">⚡ The Corruption Killer</div>
+                        <p class="project-desc">Re-architected a business-critical Excel data management system from
+                            file-based chaos to a PostgreSQL-backed ACID-compliant solution with Flask web interface.
+                            Zero retraining required — users kept their familiar Excel-like UI.</p>
+                        <div class="project-impact">
+                            <div class="impact-chip">
+                                <span class="val">100%</span>
+                                <span class="lbl">Data Integrity</span>
+                            </div>
+                            <div class="impact-chip">
+                                <span class="val">0</span>
+                                <span class="lbl">Corruption Events</span>
+                            </div>
+                        </div>
+                        <div class="project-stack">
+                            <span class="stack-tag">Python</span>
+                            <span class="stack-tag">Flask</span>
+                            <span class="stack-tag">PostgreSQL</span>
+                            <span class="stack-tag">SQLAlchemy</span>
+                            <span class="stack-tag">Bootstrap</span>
+                            <span class="stack-tag">JS</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="proj-link">View Case Study →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 2 -->
+                <div class="project-card fade-up" data-category="fullstack" data-project-id="bulk-ticket">
+                    <div class="project-thumb">
+                        <div class="project-thumb-bg p2">
+                            <svg width="80" height="80" viewBox="0 0 80 80" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <rect x="10" y="10" width="60" height="60" rx="8" stroke="rgba(168,85,247,0.4)"
+                                    stroke-width="1.5" fill="rgba(168,85,247,0.06)" />
+                                <rect x="20" y="22" width="40" height="8" rx="3" fill="rgba(168,85,247,0.3)" />
+                                <rect x="20" y="34" width="16" height="6" rx="3" fill="rgba(168,85,247,0.5)" />
+                                <rect x="40" y="34" width="20" height="6" rx="3" fill="rgba(255,255,255,0.1)" />
+                                <rect x="20" y="44" width="16" height="6" rx="3" fill="rgba(255,255,255,0.1)" />
+                                <rect x="40" y="44" width="20" height="6" rx="3" fill="rgba(168,85,247,0.3)" />
+                                <rect x="20" y="54" width="40" height="3" rx="2" fill="rgba(255,255,255,0.06)" />
+                            </svg>
+                        </div>
+                        <span class="project-cat-tag">Full Stack</span>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-name">Bulk Ticket Manager</div>
+                        <div class="project-tagline">🚀 The Workflow Accelerator</div>
+                        <p class="project-desc">Full-stack web application with Flask REST API backend and role-based
+                            access control. Admins oversee all team progress; users bulk-create, update, and track
+                            engineering support tickets from a single unified dashboard.</p>
+                        <div class="project-impact">
+                            <div class="impact-chip">
+                                <span class="val">70%</span>
+                                <span class="lbl">Time Saved</span>
+                            </div>
+                            <div class="impact-chip">
+                                <span class="val">RBAC</span>
+                                <span class="lbl">Role-Based Access</span>
+                            </div>
+                        </div>
+                        <div class="project-stack">
+                            <span class="stack-tag">Python</span>
+                            <span class="stack-tag">Flask</span>
+                            <span class="stack-tag">PostgreSQL</span>
+                            <span class="stack-tag">REST API</span>
+                            <span class="stack-tag">JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="proj-link">View Case Study →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 3 -->
+                <div class="project-card fade-up" data-category="automation devops"
+                    data-project-id="telecom-automation">
+                    <div class="project-thumb">
+                        <div class="project-thumb-bg p3">
+                            <svg width="80" height="80" viewBox="0 0 80 80" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="40" cy="40" r="25" stroke="rgba(16,185,129,0.4)" stroke-width="1.5"
+                                    fill="rgba(16,185,129,0.06)" />
+                                <circle cx="40" cy="40" r="15" stroke="rgba(16,185,129,0.3)" stroke-width="1"
+                                    stroke-dasharray="4 4" />
+                                <path d="M26 40 Q33 30 40 40 Q47 50 54 40" stroke="rgba(16,185,129,0.6)"
+                                    stroke-width="2" fill="none" />
+                                <circle cx="26" cy="40" r="3" fill="rgba(16,185,129,0.8)" />
+                                <circle cx="54" cy="40" r="3" fill="rgba(16,185,129,0.8)" />
+                                <path d="M38 28 L42 28 L40 24 Z" fill="rgba(16,185,129,0.5)" />
+                            </svg>
+                        </div>
+                        <span class="project-cat-tag">Automation + DevOps</span>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-name">Telecom Automation Suite</div>
+                        <div class="project-tagline">🔁 The Network Modernizer</div>
+                        <p class="project-desc">Python scripts to parse complex XML telecom configs, identify IPv4
+                            addresses, and generate validated IPv6 equivalents. Wrapped with Pexpect for live device
+                            interaction and automated command execution across legacy network nodes.</p>
+                        <div class="project-impact">
+                            <div class="impact-chip">
+                                <span class="val">0</span>
+                                <span class="lbl">Human Errors</span>
+                            </div>
+                            <div class="impact-chip">
+                                <span class="val">IPv6</span>
+                                <span class="lbl">Migration Ready</span>
+                            </div>
+                        </div>
+                        <div class="project-stack">
+                            <span class="stack-tag">Python</span>
+                            <span class="stack-tag">XML</span>
+                            <span class="stack-tag">Pexpect</span>
+                            <span class="stack-tag">Linux</span>
+                            <span class="stack-tag">Shell</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="proj-link">View Case Study →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 4: ONE STOP INVENTORY -->
+                <div class="project-card fade-up" data-category="fullstack enterprise"
+                    data-project-id="one-stop-inventory">
+                    <div class="project-thumb">
+                        <div class="project-thumb-bg p1">
+                            <svg width="80" height="80" viewBox="0 0 80 80" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <!-- Warehouse/Inventory Icon -->
+                                <rect x="8" y="20" width="64" height="48" rx="4" stroke="rgba(59,130,246,0.4)"
+                                    stroke-width="1.5" fill="rgba(59,130,246,0.08)" />
+                                <rect x="16" y="28" width="48" height="8" rx="2" fill="rgba(59,130,246,0.3)" />
+                                <rect x="16" y="40" width="20" height="4" rx="1" fill="rgba(255,255,255,0.15)" />
+                                <rect x="16" y="48" width="32" height="4" rx="1" fill="rgba(255,255,255,0.1)" />
+                                <rect x="16" y="56" width="24" height="4" rx="1" fill="rgba(255,255,255,0.08)" />
+                                <!-- Database Icon -->
+                                <ellipse cx="60" cy="52" rx="10" ry="4" fill="rgba(16,185,129,0.2)"
+                                    stroke="rgba(16,185,129,0.5)" stroke-width="1.5" />
+                                <path d="M50 52v8c0 2.2 4.5 4 10 4s10-1.8 10-4v-8" stroke="rgba(16,185,129,0.5)"
+                                    stroke-width="1.5" fill="none" />
+                                <path d="M50 60v4c0 2.2 4.5 4 10 4s10-1.8 10-4v-4" stroke="rgba(16,185,129,0.3)"
+                                    stroke-width="1" fill="none" />
+                                <!-- Checkmark for "All-in-One" -->
+                                <path d="M56 48l3 3 6-6" stroke="#10b981" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <span class="project-cat-tag">Full Stack + Enterprise</span>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-name">One Stop Inventory</div>
+                        <div class="project-tagline">🏭 Multi-Domain Inventory Management</div>
+                        <p class="project-desc">Production-grade Django inventory system with role-based access control,
+                            multi-domain support, Excel import/export, and automated email notifications. Built for
+                            enterprise teams with granular permissions and audit trails.</p>
+                        <div class="project-impact">
+                            <div class="impact-chip">
+                                <span class="val">RBAC</span>
+                                <span class="lbl">Role-Based Access</span>
+                            </div>
+                            <div class="impact-chip">
+                                <span class="val">✓</span>
+                                <span class="lbl">ACID Compliant</span>
+                            </div>
+                        </div>
+                        <div class="project-stack">
+                            <span class="stack-tag">Python</span>
+                            <span class="stack-tag">Django</span>
+                            <span class="stack-tag">PostgreSQL</span>
+                            <span class="stack-tag">pandas</span>
+                            <span class="stack-tag">SMTP</span>
+                            <span class="stack-tag">jQuery</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="proj-link">View Case Study →</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+        <div class="container">
+            <div class="section-tag">Expertise</div>
+            <h2 class="section-h2">Skills &amp; Proficiency</h2>
+            <p class="section-sub">Two years of production engineering across backend, automation, cloud, and DevOps.
+            </p>
+
+            <div class="skills-grid" style="margin-top:56px">
+
+                <div class="skill-cat-card fade-up">
+                    <div class="skill-cat-title">
+                        <div class="skill-cat-icon blue">🐍</div>
+                        Backend Development
+                    </div>
+                    <div class="skill-row">
+                        <div class="skill-meta"><span class="skill-name">Python</span><span class="skill-pct">90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-fill" style="--w:0.90" data-width="0.90"></div>
+                        </div>
+                    </div>
+                    <div class="skill-row">
+                        <div class="skill-meta"><span class="skill-name">Django</span><span class="skill-pct">85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-fill" data-width="0.85"></div>
+                        </div>
+                    </div>
+                    <div class="skill-row">
+                        <div class="skill-meta"><span class="skill-name">Flask</span><span class="skill-pct">85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-fill" data-width="0.85"></div>
+                        </div>
+                    </div>
+                    <div class="skill-row">
+                        <div class="skill-meta"><span class="skill-name">REST APIs</span><span
+                                class="skill-pct">90%</span></div>
+                        <div class="skill-bar">
+                            <div class="skill-fill" data-width="0.90"></div>
+                        </div>
+                    </div>
+                    <div class="skill-row">
+                        <div class="skill-meta"><span class="skill-name">PostgreSQL</span><span
+                                class="skill-pct">85%</span></div>
+                        <div class="skill-bar">
+                            <div class="skill-fill" data-width="0.85"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-cat-card fade-up">
+                    <div class="skill-cat-title">
+                        <div class="skill-cat-icon purple">🤖</div>
+                        Automation &amp; Scripting
+                    </div>
+                    <div class="skill-row">
+                        <div class="skill-meta"><span class="skill-name">Pandas / Data Processing</span><span
+                                class="skill-pct">85%</span></div>
+                        <div class="skill-bar">
+                            <div class="skill-fill" data-width="0.85"></div>
+                        </div>
+                    </div>
+                    <div class="skill-row">
+                        <div class="skill-meta"><span class="skill-name">Linux / Shell Scripting</span><span
+                                class="skill-pct">80%</span></div>
+                        <div class="skill-bar">
+                            <div class="skill-fill" data-width="0.80"></div>
+                        </div>
+                    </div>
+                    <div class="skill-row">
+                        <div class="skill-meta"><span class="skill-name">Pexpect (Device Automation)</span><span
+                                class="skill-pct">75%</span></div>
+                        <div class="skill-bar">
+                            <div class="skill-fill" data-width="0.75"></div>
+                        </div>
+                    </div>
+                    <div class="skill-row">
+                        <div class="skill-meta"><span class="skill-name">XML / JSON Parsing</span><span
+                                class="skill-pct">80%</span></div>
+                        <div class="skill-bar">
+                            <div class="skill-fill" data-width="0.80"></div>
+                        </div>
+                    </div>
+                    <div class="skill-row">
+                        <div class="skill-meta"><span class="skill-name">Celery / Redis</span><span
+                                class="skill-pct">75%</span></div>
+                        <div class="skill-bar">
+                            <div class="skill-fill" data-width="0.75"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-cat-card fade-up">
+                    <div class="skill-cat-title">
+                        <div class="skill-cat-icon green">☁️</div>
+                        Cloud &amp; DevOps
+                    </div>
+                    <div class="skill-row">
+                        <div class="skill-meta"><span class="skill-name">Google Cloud Platform</span><span
+                                class="skill-pct">70%</span></div>
+                        <div class="skill-bar">
+                            <div class="skill-fill" data-width="0.70"></div>
+                        </div>
+                    </div>
+                    <div class="skill-row">
+                        <div class="skill-meta"><span class="skill-name">Docker</span><span class="skill-pct">75%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-fill" data-width="0.75"></div>
+                        </div>
+                    </div>
+                    <div class="skill-row">
+                        <div class="skill-meta"><span class="skill-name">Git / GitHub Actions</span><span
+                                class="skill-pct">85%</span></div>
+                        <div class="skill-bar">
+                            <div class="skill-fill" data-width="0.85"></div>
+                        </div>
+                    </div>
+                    <div class="skill-row">
+                        <div class="skill-meta"><span class="skill-name">Nginx / Gunicorn</span><span
+                                class="skill-pct">70%</span></div>
+                        <div class="skill-bar">
+                            <div class="skill-fill" data-width="0.70"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-cat-card fade-up">
+                    <div class="skill-cat-title">
+                        <div class="skill-cat-icon amber">🎨</div>
+                        Frontend &amp; Tools
+                    </div>
+                    <div class="skill-row">
+                        <div class="skill-meta"><span class="skill-name">JavaScript</span><span
+                                class="skill-pct">70%</span></div>
+                        <div class="skill-bar">
+                            <div class="skill-fill" data-width="0.70"></div>
+                        </div>
+                    </div>
+                    <div class="skill-row">
+                        <div class="skill-meta"><span class="skill-name">HTML / CSS</span><span
+                                class="skill-pct">80%</span></div>
+                        <div class="skill-bar">
+                            <div class="skill-fill" data-width="0.80"></div>
+                        </div>
+                    </div>
+                    <div class="skill-row">
+                        <div class="skill-meta"><span class="skill-name">SQLAlchemy</span><span
+                                class="skill-pct">80%</span></div>
+                        <div class="skill-bar">
+                            <div class="skill-fill" data-width="0.80"></div>
+                        </div>
+                    </div>
+                    <div class="skill-row">
+                        <div class="skill-meta"><span class="skill-name">Bootstrap</span><span
+                                class="skill-pct">75%</span></div>
+                        <div class="skill-bar">
+                            <div class="skill-fill" data-width="0.75"></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Certs section -->
+            <div style="margin-top:56px;padding:36px;background:var(--card);border:1px solid var(--border);border-radius:var(--r)"
+                class="fade-up">
+                <div
+                    style="font-family:var(--font-head);font-size:20px;font-weight:700;margin-bottom:24px;display:flex;align-items:center;gap:10px">
+                    🏆 Certifications
+                </div>
+                <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px">
+                    <div
+                        style="display:flex;align-items:center;gap:14px;padding:16px;background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:10px">
+                        <div style="font-size:28px">🌐</div>
+                        <div>
+                            <div style="font-size:14px;font-weight:600;color:var(--text)">Google Cloud Infrastructure
+                            </div>
+                            <div style="font-size:12px;color:var(--text3);margin-top:2px">Google Cloud · 2023</div>
+                        </div>
+                    </div>
+                    <div
+                        style="display:flex;align-items:center;gap:14px;padding:16px;background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:10px">
+                        <div style="font-size:28px">📡</div>
+                        <div>
+                            <div style="font-size:14px;font-weight:600;color:var(--text)">BCSS NDO Certification</div>
+                            <div style="font-size:12px;color:var(--text3);margin-top:2px">Ericsson · Network Design
+                                &amp; Ops</div>
+                        </div>
+                    </div>
+                    <div
+                        style="display:flex;align-items:center;gap:14px;padding:16px;background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:10px">
+                        <div style="font-size:28px">🤖</div>
+                        <div>
+                            <div style="font-size:14px;font-weight:600;color:var(--text)">BCSS RPA Certification</div>
+                            <div style="font-size:12px;color:var(--text3);margin-top:2px">Ericsson · Robotic Process
+                                Automation</div>
+                        </div>
+                    </div>
+                    <div
+                        style="display:flex;align-items:center;gap:14px;padding:16px;background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:10px">
+                        <div style="font-size:28px">⚡</div>
+                        <div>
+                            <div style="font-size:14px;font-weight:600;color:var(--text)">Agile Practitioner</div>
+                            <div style="font-size:12px;color:var(--text3);margin-top:2px">Sprint ceremonies · Client
+                                interaction</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA STRIP -->
+    <div class="cta-strip">
+        <div class="cta-strip-glow"></div>
+        <div class="container" style="position:relative;z-index:2">
+            <div class="section-tag" style="margin-bottom:20px">Let's Work Together</div>
+            <h2 class="section-h2" style="max-width:700px;margin:0 auto 20px">Ready to build something<br><span
+                    style="background:linear-gradient(135deg,var(--blue),var(--purple));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">scalable?</span>
+            </h2>
+            <p class="section-sub" style="margin:0 auto 36px;text-align:center">I'm currently open to senior Backend
+                Developer &amp; Automation Engineer opportunities.</p>
+            <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap">
+                <a href="#contact" class="btn-primary">Start a Conversation →</a>
+                <a href="https://linkedin.com/in/aditya-prakash-aadii" class="btn-secondary" target="_blank">View
+                    LinkedIn ↗</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <div class="container">
+            <div class="section-tag">Contact</div>
+            <h2 class="section-h2">Get In Touch</h2>
+            <p class="section-sub">Whether it's a job opportunity, a project, or just a conversation about backend
+                systems — I'd love to hear from you.</p>
+
+            <div class="contact-grid" style="margin-top:56px">
+                <div class="fade-up">
+                    <div class="contact-info-item">
+                        <div class="contact-info-icon">✉️</div>
+                        <div>
+                            <div class="contact-info-label">Email</div>
+                            <div class="contact-info-val"><a
+                                    href="mailto:aditya.prakash7665@gmail.com">aditya.prakash7665@gmail.com</a></div>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="contact-info-icon">📱</div>
+                        <div>
+                            <div class="contact-info-label">Phone</div>
+                            <div class="contact-info-val"><a href="tel:+917665504664">+91 7665504664</a></div>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="contact-info-icon">🔗</div>
+                        <div>
+                            <div class="contact-info-label">LinkedIn</div>
+                            <div class="contact-info-val"><a href="https://linkedin.com/in/aditya-prakash-aadii"
+                                    target="_blank">aditya-prakash-aadii</a></div>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="contact-info-icon">📍</div>
+                        <div>
+                            <div class="contact-info-label">Location</div>
+                            <div class="contact-info-val">Noida, India · Open to Remote</div>
+                        </div>
+                    </div>
+                    <div class="social-btns">
+                        <a href="mailto:aditya.prakash7665@gmail.com" class="social-btn">✉️ Email Me</a>
+                        <a href="https://linkedin.com/in/aditya-prakash-aadii" class="social-btn" target="_blank">🔗
+                            LinkedIn</a>
+                        <a href="https://github.com" class="social-btn" target="_blank">⌥ GitHub</a>
+                    </div>
+                    <div
+                        style="margin-top:36px;padding:24px;background:linear-gradient(135deg,rgba(59,130,246,0.08),rgba(168,85,247,0.05));border:1px solid rgba(59,130,246,0.2);border-radius:12px">
+                        <div style="font-size:14px;font-weight:600;color:var(--text);margin-bottom:8px">🟢 Currently
+                            Available</div>
+                        <div style="font-size:13px;color:var(--text2);line-height:1.6">Open to full-time Senior Backend
+                            Developer &amp; Automation Engineer roles. Response time: within 24 hours.</div>
+                    </div>
+                </div>
+
+                <!-- CONTACT FORM - FormSubmit.co Integration -->
+                <div class="contact-form fade-up">
+                    <div id="form-fields">
+                        <h3
+                            style="font-family:var(--font-head);font-size:22px;font-weight:700;margin-bottom:24px;letter-spacing:-0.01em">
+                            Send a Message
+                        </h3>
+
+                        <!-- ✅ FormSubmit.co Form -->
+                        <form action="https://formsubmit.co/aditya.prakash7665@gmail.com" method="POST"
+                            id="contactForm">
+
+                            <!-- Anti-spam honeypot -->
+                            <input type="text" name="_honey" style="display:none">
+
+                            <!-- Disable captcha -->
+                            <input type="hidden" name="_captcha" value="false">
+
+                            <!-- Custom subject -->
+                            <input type="hidden" name="_subject" value="📩 New Portfolio Message from Website">
+
+                            <!-- Reply-to email -->
+                            <input type="hidden" name="_replyto" value="">
+
+                            <!-- Auto-response message -->
+                            <input type="hidden" name="_autoresponse"
+                                value="Thank you for your message! I'll get back to you within 24 hours.">
+
+                            <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+                                <div class="form-group">
+                                    <label class="form-label">Your Name *</label>
+                                    <input type="text" name="name" class="form-input" placeholder="John Doe" required>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Your Email *</label>
+                                    <input type="email" name="email" class="form-input" placeholder="john@company.com"
+                                        required
+                                        onchange="document.querySelector('input[name=\'_replyto\']').value=this.value">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label">Subject *</label>
+                                <input type="text" name="subject" class="form-input"
+                                    placeholder="Job Opportunity / Project Collaboration" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label">Message *</label>
+                                <textarea name="message" class="form-textarea"
+                                    placeholder="Hi Aditya, I'd love to discuss..." required></textarea>
+                            </div>
+
+                            <button type="submit" class="form-submit" id="submitBtn">
+                                <span>Send Message →</span>
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Success Message -->
+                    <div class="form-success" id="form-success" style="display:none">
+                        <div style="font-size:48px;margin-bottom:16px">✅</div>
+                        <div style="font-family:var(--font-head);font-size:22px;font-weight:700;margin-bottom:8px">
+                            Message Sent!
+                        </div>
+                        <div style="font-size:14px;color:var(--text2)">
+                            Thanks for reaching out. I'll get back to you within 24 hours.
+                        </div>
+                        <button onclick="resetForm()" class="btn-secondary" style="margin-top:20px">
+                            Send Another Message
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-logo">Aditya Prakash</div>
+            <div class="footer-links">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact</a>
+                <a href="https://linkedin.com/in/aditya-prakash-aadii" target="_blank">LinkedIn</a>
+            </div>
+            <div class="footer-copy">
+                © 2025 Aditya Prakash · Automation Engineer &amp; Backend Developer · Noida, India<br>
+                <span style="font-size:12px;color:var(--text3);margin-top:6px;display:block">Built with precision.
+                    Deployed with confidence.</span>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- ============================================================================ -->
+    <!-- CASE STUDY MODAL - Reusable for all projects -->
+    <!-- ============================================================================ -->
+    <div class="case-study-modal" id="caseStudyModal"
+        style="display: none; position: fixed; inset: 0; z-index: 9999; background: rgba(6,9,18,0.95); backdrop-filter: blur(12px);">
+
+        <!-- Modal Background Particles -->
+        <canvas id="modal-particles" style="position: absolute; inset: 0; z-index: 0;"></canvas>
+
+        <!-- Close Button -->
+        <button class="modal-close-btn" onclick="closeCaseStudy()"
+            style="position: absolute; top: 24px; right: 24px; z-index: 10; width: 44px; height: 44px; border-radius: 50%; background: var(--card); border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; cursor: none; transition: all 0.3s;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--text2)" stroke-width="2">
+                <line x1="18" y1="6" x2="6" y2="18" />
+                <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+        </button>
+
+        <!-- Modal Content -->
+        <div class="modal-scroll"
+            style="position: absolute; inset: 0; overflow-y: auto; padding: 80px 40px 40px; z-index: 5;">
+            <div class="modal-inner" style="max-width: 1100px; margin: 0 auto;">
+
+                <!-- Project Header -->
+                <div class="case-header fade-up" style="margin-bottom: 48px;">
+                    <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 20px;">
+                        <span class="project-cat-tag"
+                            style="position: static; background: var(--blue-dim); border-color: rgba(59,130,246,0.3);">Full
+                            Stack + Automation</span>
+                        <span style="font-size: 12px; color: var(--text3); font-family: var(--font-mono);">2024 · 3
+                            Months</span>
+                    </div>
+                    <h1 class="case-title"
+                        style="font-family: var(--font-head); font-size: clamp(32px, 5vw, 56px); font-weight: 800; line-height: 1.1; letter-spacing: -0.03em; margin-bottom: 16px; background: linear-gradient(135deg, #fff 30%, var(--blue) 60%, var(--purple) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">
+                        GDR Tool — The Corruption Killer
+                    </h1>
+                    <p class="case-tagline"
+                        style="font-size: 18px; color: var(--text2); line-height: 1.6; max-width: 700px;">
+                        Re-architected a business-critical Excel data management system from file-based chaos to a
+                        PostgreSQL-backed ACID-compliant solution with Flask web interface.
+                    </p>
+                </div>
+
+                <!-- Quick Stats -->
+                <div class="case-stats fade-up"
+                    style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-bottom: 56px;">
+                    <div class="stat-card"
+                        style="background: var(--card); border: 1px solid var(--border); border-radius: var(--r); padding: 20px; text-align: center;">
+                        <div
+                            style="font-family: var(--font-head); font-size: 32px; font-weight: 800; color: var(--green); margin-bottom: 4px;">
+                            100%</div>
+                        <div
+                            style="font-size: 12px; color: var(--text3); text-transform: uppercase; letter-spacing: 0.05em;">
+                            Data Integrity</div>
+                    </div>
+                    <div class="stat-card"
+                        style="background: var(--card); border: 1px solid var(--border); border-radius: var(--r); padding: 20px; text-align: center;">
+                        <div
+                            style="font-family: var(--font-head); font-size: 32px; font-weight: 800; color: var(--blue); margin-bottom: 4px;">
+                            0</div>
+                        <div
+                            style="font-size: 12px; color: var(--text3); text-transform: uppercase; letter-spacing: 0.05em;">
+                            Corruption Events</div>
+                    </div>
+                    <div class="stat-card"
+                        style="background: var(--card); border: 1px solid var(--border); border-radius: var(--r); padding: 20px; text-align: center;">
+                        <div
+                            style="font-family: var(--font-head); font-size: 32px; font-weight: 800; color: var(--purple); margin-bottom: 4px;">
+                            2.4K</div>
+                        <div
+                            style="font-size: 12px; color: var(--text3); text-transform: uppercase; letter-spacing: 0.05em;">
+                            Records Processed</div>
+                    </div>
+                    <div class="stat-card"
+                        style="background: var(--card); border: 1px solid var(--border); border-radius: var(--r); padding: 20px; text-align: center;">
+                        <div
+                            style="font-family: var(--font-head); font-size: 32px; font-weight: 800; color: var(--amber); margin-bottom: 4px;">
+                            3 mo</div>
+                        <div
+                            style="font-size: 12px; color: var(--text3); text-transform: uppercase; letter-spacing: 0.05em;">
+                            Development</div>
+                    </div>
+                </div>
+
+                <!-- Problem Section -->
+                <section class="case-section fade-up" style="margin-bottom: 64px;">
+                    <h2 class="section-h2"
+                        style="font-family: var(--font-head); font-size: 28px; font-weight: 700; margin-bottom: 24px; display: flex; align-items: center; gap: 12px;">
+                        <span
+                            style="width: 36px; height: 36px; background: var(--red-dim, rgba(239,68,68,0.1)); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 16px;">⚠️</span>
+                        The Problem
+                    </h2>
+                    <div
+                        style="background: var(--card); border: 1px solid var(--border); border-radius: var(--r); padding: 28px;">
+                        <ul style="list-style: none; display: grid; gap: 16px;">
+                            <li style="display: flex; gap: 12px; align-items: flex-start;">
+                                <span style="color: var(--red, #ef4444); font-size: 18px; margin-top: 2px;">•</span>
+                                <span style="color: var(--text2); line-height: 1.7;">Excel files stored on shared
+                                    network drives caused frequent <strong style="color: var(--text);">file
+                                        corruption</strong> during concurrent access</span>
+                            </li>
+                            <li style="display: flex; gap: 12px; align-items: flex-start;">
+                                <span style="color: var(--red); font-size: 18px; margin-top: 2px;">•</span>
+                                <span style="color: var(--text2); line-height: 1.7;">No audit trail — impossible to
+                                    track who changed what and when</span>
+                            </li>
+                            <li style="display: flex; gap: 12px; align-items: flex-start;">
+                                <span style="color: var(--red); font-size: 18px; margin-top: 2px;">•</span>
+                                <span style="color: var(--text2); line-height: 1.7;">Manual data validation led to
+                                    <strong style="color: var(--text);">human errors</strong> in critical inventory
+                                    records</span>
+                            </li>
+                            <li style="display: flex; gap: 12px; align-items: flex-start;">
+                                <span style="color: var(--red); font-size: 18px; margin-top: 2px;">•</span>
+                                <span style="color: var(--text2); line-height: 1.7;">Zero rollback capability — one bad
+                                    save could lose hours of work</span>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Solution Section -->
+                <section class="case-section fade-up" style="margin-bottom: 64px;">
+                    <h2 class="section-h2"
+                        style="font-family: var(--font-head); font-size: 28px; font-weight: 700; margin-bottom: 24px; display: flex; align-items: center; gap: 12px;">
+                        <span
+                            style="width: 36px; height: 36px; background: var(--green-dim); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 16px;">✅</span>
+                        The Solution
+                    </h2>
+                    <div style="display: grid; gap: 24px;">
+                        <div
+                            style="background: var(--card); border: 1px solid var(--border); border-radius: var(--r); padding: 28px;">
+                            <h3
+                                style="font-family: var(--font-head); font-size: 18px; font-weight: 600; margin-bottom: 16px; color: var(--blue);">
+                                🗄️ PostgreSQL Backend</h3>
+                            <p style="color: var(--text2); line-height: 1.7; margin-bottom: 16px;">Migrated from
+                                file-based storage to ACID-compliant PostgreSQL with proper indexing, foreign keys, and
+                                transaction isolation.</p>
+                            <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+                                <span class="stack-tag"
+                                    style="background: var(--blue-dim); border-color: rgba(59,130,246,0.3);">ACID
+                                    Transactions</span>
+                                <span class="stack-tag"
+                                    style="background: var(--blue-dim); border-color: rgba(59,130,246,0.3);">Row-Level
+                                    Locking</span>
+                                <span class="stack-tag"
+                                    style="background: var(--blue-dim); border-color: rgba(59,130,246,0.3);">Automated
+                                    Backups</span>
+                            </div>
+                        </div>
+                        <div
+                            style="background: var(--card); border: 1px solid var(--border); border-radius: var(--r); padding: 28px;">
+                            <h3
+                                style="font-family: var(--font-head); font-size: 18px; font-weight: 600; margin-bottom: 16px; color: var(--purple);">
+                                🌐 Flask Web Interface</h3>
+                            <p style="color: var(--text2); line-height: 1.7; margin-bottom: 16px;">Built familiar
+                                Excel-like UI with Flask + Bootstrap so users needed zero retraining. Added real-time
+                                validation and auto-save.</p>
+                            <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+                                <span class="stack-tag"
+                                    style="background: var(--purple-dim); border-color: rgba(168,85,247,0.3);">Zero
+                                    Training Required</span>
+                                <span class="stack-tag"
+                                    style="background: var(--purple-dim); border-color: rgba(168,85,247,0.3);">Auto-Save
+                                    Every 30s</span>
+                                <span class="stack-tag"
+                                    style="background: var(--purple-dim); border-color: rgba(168,85,247,0.3);">Real-time
+                                    Validation</span>
+                            </div>
+                        </div>
+                        <div
+                            style="background: var(--card); border: 1px solid var(--border); border-radius: var(--r); padding: 28px;">
+                            <h3
+                                style="font-family: var(--font-head); font-size: 18px; font-weight: 600; margin-bottom: 16px; color: var(--green);">
+                                🔐 Audit & Rollback</h3>
+                            <p style="color: var(--text2); line-height: 1.7; margin-bottom: 16px;">Every change logged
+                                with user, timestamp, and before/after values. One-click rollback to any previous state.
+                            </p>
+                            <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+                                <span class="stack-tag"
+                                    style="background: var(--green-dim); border-color: rgba(16,185,129,0.3);">Full Audit
+                                    Trail</span>
+                                <span class="stack-tag"
+                                    style="background: var(--green-dim); border-color: rgba(16,185,129,0.3);">Point-in-Time
+                                    Recovery</span>
+                                <span class="stack-tag"
+                                    style="background: var(--green-dim); border-color: rgba(16,185,129,0.3);">Change
+                                    Diff Viewer</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Architecture Diagram -->
+                <section class="case-section fade-up" style="margin-bottom: 64px;">
+                    <h2 class="section-h2"
+                        style="font-family: var(--font-head); font-size: 28px; font-weight: 700; margin-bottom: 24px; display: flex; align-items: center; gap: 12px;">
+                        <span
+                            style="width: 36px; height: 36px; background: var(--blue-dim); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 16px;">🏗️</span>
+                        Architecture
+                    </h2>
+                    <div
+                        style="background: var(--bg3); border: 1px solid var(--border); border-radius: var(--r); padding: 24px; font-family: var(--font-mono); font-size: 13px; overflow-x: auto;">
+                        <pre style="margin: 0; color: var(--text2); line-height: 2;"><span class="t-comment"># High-Level Architecture</span>
+<span class="t-keyword">┌─────────────────┐</span>
+<span class="t-keyword">│</span>  Browser (UI)   <span class="t-keyword">│</span>
+<span class="t-keyword">└────────┬────────┘</span>
+<span class="t-keyword">         │ HTTPS</span>
+<span class="t-keyword">         ▼</span>
+<span class="t-keyword">┌─────────────────┐</span>
+<span class="t-keyword">│</span>  Flask App      <span class="t-keyword">│</span>  <span class="t-comment"># REST API + Jinja2</span>
+<span class="t-keyword">│</span>  • Auth (JWT)   <span class="t-keyword">│</span>
+<span class="t-keyword">│</span>  • Validation   <span class="t-keyword">│</span>
+<span class="t-keyword">│</span>  • Business Logic<span class="t-keyword">│</span>
+<span class="t-keyword">└────────┬────────┘</span>
+<span class="t-keyword">         │ SQLAlchemy</span>
+<span class="t-keyword">         ▼</span>
+<span class="t-keyword">┌─────────────────┐</span>
+<span class="t-keyword">│</span>  PostgreSQL     <span class="t-keyword">│</span>  <span class="t-comment"># ACID Transactions</span>
+<span class="t-keyword">│</span>  • main_data    <span class="t-keyword">│</span>
+<span class="t-keyword">│</span>  • audit_log    <span class="t-keyword">│</span>
+<span class="t-keyword">│</span>  • user_perms   <span class="t-keyword">│</span>
+<span class="t-keyword">└─────────────────┘</span></pre>
+                    </div>
+                </section>
+
+                <!-- Code Snippet -->
+                <section class="case-section fade-up" style="margin-bottom: 64px;">
+                    <h2 class="section-h2"
+                        style="font-family: var(--font-head); font-size: 28px; font-weight: 700; margin-bottom: 24px; display: flex; align-items: center; gap: 12px;">
+                        <span
+                            style="width: 36px; height: 36px; background: var(--purple-dim); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 16px;">💻</span>
+                        Key Code: ACID Transaction
+                    </h2>
+                    <div
+                        style="background: var(--bg3); border: 1px solid var(--border); border-radius: var(--r); padding: 24px; font-family: var(--font-mono); font-size: 13px; overflow-x: auto;">
+                        <pre
+                            style="margin: 0; color: var(--text2); line-height: 1.8;"><span class="t-keyword">from</span> flask <span class="t-keyword">import</span> jsonify
+<span class="t-keyword">from</span> sqlalchemy <span class="t-keyword">import</span> create_engine, text
+
+<span class="t-keyword">class</span> <span class="t-fn">DataIntegrityEngine</span>:
+    <span class="t-keyword">def</span> <span class="t-fn">__init__</span>(<span class="t-var">self</span>):
+        <span class="t-var">self.engine</span> = create_engine(
+            <span class="t-str">"postgresql://prod"</span>,
+            isolation_level=<span class="t-str">"SERIALIZABLE"</span>  <span class="t-comment"># Strongest isolation</span>
+        )
+    
+    <span class="t-keyword">def</span> <span class="t-fn">update_inventory</span>(<span class="t-var">self</span>, <span class="t-var">data</span>):
+        <span class="t-keyword">with</span> <span class="t-var">self.engine.begin</span>() <span class="t-keyword">as</span> conn:  <span class="t-comment"># Auto-commit/rollback</span>
+            <span class="t-comment"># 1. Validate business rules</span>
+            <span class="t-keyword">if</span> <span class="t-keyword">not</span> <span class="t-var">self._validate</span>(data):
+                conn.rollback()
+                <span class="t-keyword">return</span> {<span class="t-str">"error"</span>: <span class="t-str">"Validation failed"</span>}
+            
+            <span class="t-comment"># 2. Log old state for audit</span>
+            conn.execute(text(<span class="t-str">"""
+                INSERT INTO audit_log (table_name, record_id, old_value, changed_by)
+                VALUES (:tbl, :id, :old, :user)
+            """</span>), {<span class="t-str">"tbl"</span>: <span class="t-str">"inventory"</span>, <span class="t-str">"id"</span>: data[<span class="t-str">"id"</span>], 
+                     <span class="t-str">"old"</span>: <span class="t-var">self._get_old</span>(data[<span class="t-str">"id"</span>]), <span class="t-str">"user"</span>: current_user})
+            
+            <span class="t-comment"># 3. Apply update</span>
+            result = conn.execute(text(<span class="t-str">"""
+                UPDATE inventory SET status = :status, updated_at = NOW()
+                WHERE id = :id
+            """</span>), {<span class="t-str">"status"</span>: data[<span class="t-str">"status"</span>], <span class="t-str">"id"</span>: data[<span class="t-str">"id"</span>]})
+            
+            <span class="t-comment"># 4. Return result</span>
+            <span class="t-keyword">return</span> {<span class="t-str">"success"</span>: <span class="t-var">True</span>, <span class="t-str">"rows"</span>: result.rowcount}</pre>
+                    </div>
+                </section>
+
+                <!-- Results Section -->
+                <section class="case-section fade-up" style="margin-bottom: 64px;">
+                    <h2 class="section-h2"
+                        style="font-family: var(--font-head); font-size: 28px; font-weight: 700; margin-bottom: 24px; display: flex; align-items: center; gap: 12px;">
+                        <span
+                            style="width: 36px; height: 36px; background: var(--green-dim); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 16px;">📈</span>
+                        Results & Impact
+                    </h2>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px;">
+                        <div
+                            style="background: linear-gradient(135deg, var(--green-dim), transparent); border: 1px solid rgba(16,185,129,0.3); border-radius: var(--r); padding: 24px;">
+                            <div
+                                style="font-family: var(--font-head); font-size: 42px; font-weight: 800; color: var(--green); margin-bottom: 8px;">
+                                100%</div>
+                            <div style="color: var(--text2); line-height: 1.6;">Eliminated data corruption incidents —
+                                zero file losses since launch</div>
+                        </div>
+                        <div
+                            style="background: linear-gradient(135deg, var(--blue-dim), transparent); border: 1px solid rgba(59,130,246,0.3); border-radius: var(--r); padding: 24px;">
+                            <div
+                                style="font-family: var(--font-head); font-size: 42px; font-weight: 800; color: var(--blue); margin-bottom: 8px;">
+                                3.2x</div>
+                            <div style="color: var(--text2); line-height: 1.6;">Faster data processing — batch
+                                operations now complete in seconds, not minutes</div>
+                        </div>
+                        <div
+                            style="background: linear-gradient(135deg, var(--purple-dim), transparent); border: 1px solid rgba(168,85,247,0.3); border-radius: var(--r); padding: 24px;">
+                            <div
+                                style="font-family: var(--font-head); font-size: 42px; font-weight: 800; color: var(--purple); margin-bottom: 8px;">
+                                0 hrs</div>
+                            <div style="color: var(--text2); line-height: 1.6;">Training time — users adopted new system
+                                immediately due to familiar UI</div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Tech Stack -->
+                <section class="case-section fade-up" style="margin-bottom: 64px;">
+                    <h2 class="section-h2"
+                        style="font-family: var(--font-head); font-size: 28px; font-weight: 700; margin-bottom: 24px; display: flex; align-items: center; gap: 12px;">
+                        <span
+                            style="width: 36px; height: 36px; background: var(--amber); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 16px; color: #000;">🛠️</span>
+                        Tech Stack
+                    </h2>
+                    <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+                        <span class="stack-tag" style="padding: 8px 16px; font-size: 13px;">🐍 Python 3.11</span>
+                        <span class="stack-tag" style="padding: 8px 16px; font-size: 13px;">🌐 Flask 3.0</span>
+                        <span class="stack-tag" style="padding: 8px 16px; font-size: 13px;">🗄️ PostgreSQL 15</span>
+                        <span class="stack-tag" style="padding: 8px 16px; font-size: 13px;">🔗 SQLAlchemy 2.0</span>
+                        <span class="stack-tag" style="padding: 8px 16px; font-size: 13px;">🎨 Bootstrap 5</span>
+                        <span class="stack-tag" style="padding: 8px 16px; font-size: 13px;">⚡ jQuery 3.7</span>
+                        <span class="stack-tag" style="padding: 8px 16px; font-size: 13px;">🔐 JWT Auth</span>
+                        <span class="stack-tag" style="padding: 8px 16px; font-size: 13px;">📊 Pandas</span>
+                    </div>
+                </section>
+
+                <!-- Lessons Learned -->
+                <section class="case-section fade-up" style="margin-bottom: 48px;">
+                    <h2 class="section-h2"
+                        style="font-family: var(--font-head); font-size: 28px; font-weight: 700; margin-bottom: 24px; display: flex; align-items: center; gap: 12px;">
+                        <span
+                            style="width: 36px; height: 36px; background: var(--blue-dim); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 16px;">💡</span>
+                        Lessons Learned
+                    </h2>
+                    <div
+                        style="background: var(--card); border: 1px solid var(--border); border-radius: var(--r); padding: 28px;">
+                        <ul style="list-style: none; display: grid; gap: 16px;">
+                            <li style="display: flex; gap: 12px; align-items: flex-start;">
+                                <span style="color: var(--blue); font-size: 18px; margin-top: 2px;">→</span>
+                                <span style="color: var(--text2); line-height: 1.7;"><strong
+                                        style="color: var(--text);">User familiarity > Technical perfection</strong> —
+                                    Keeping the Excel-like UI was critical for adoption</span>
+                            </li>
+                            <li style="display: flex; gap: 12px; align-items: flex-start;">
+                                <span style="color: var(--blue); font-size: 18px; margin-top: 2px;">→</span>
+                                <span style="color: var(--text2); line-height: 1.7;"><strong
+                                        style="color: var(--text);">Audit trails are non-negotiable</strong> for
+                                    business-critical data systems</span>
+                            </li>
+                            <li style="display: flex; gap: 12px; align-items: flex-start;">
+                                <span style="color: var(--blue); font-size: 18px; margin-top: 2px;">→</span>
+                                <span style="color: var(--text2); line-height: 1.7;"><strong
+                                        style="color: var(--text);">Test transactions at scale early</strong> — what
+                                    works for 100 rows may fail at 10K</span>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Navigation -->
+                <div class="case-nav fade-up"
+                    style="display: flex; justify-content: space-between; align-items: center; padding-top: 32px; border-top: 1px solid var(--border);">
+                    <button onclick="closeCaseStudy()" class="btn-secondary"
+                        style="display: inline-flex; align-items: center; gap: 8px; padding: 12px 24px; border-radius: 10px; font-size: 14px; font-weight: 500; background: transparent; color: var(--text); border: 1px solid var(--border); cursor: none; transition: all 0.3s;">
+                        ← Back to Projects
+                    </button>
+                    <div style="display: flex; gap: 12px;">
+                        <button class="btn-secondary"
+                            style="padding: 12px 20px; border-radius: 8px; font-size: 13px; border: 1px solid var(--border); cursor: none;">←
+                            Prev</button>
+                        <button class="btn-primary"
+                            style="padding: 12px 20px; border-radius: 8px; font-size: 13px; background: var(--blue); border: none; cursor: none;">Next
+                            →</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <script src="js/main.js"></script>
+
+
+
+</body>
+
+
+</html>
