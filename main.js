@@ -190,12 +190,13 @@ document.getElementById('hamburger').addEventListener('click', () => {
     nl.style.borderBottom = '1px solid rgba(255,255,255,0.08)';
 });
 
-// ============================================================
-// RESUME DOWNLOAD (opens mailto as fallback)
-// ============================================================
 document.getElementById('resume-btn').addEventListener('click', e => {
-    e.preventDefault();
-    alert('Resume download: Please add your resume PDF to this project and update this link. For now, reach out via email at aditya.prakash7665@gmail.com');
+    const fileExists = true; 
+
+    if (!fileExists) {
+        e.preventDefault();
+        alert('Resume not available yet. Contact via email.');
+    }
 });
 
 // Observe stats section
